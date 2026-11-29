@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2118,
-  "lastUpdate": "2026-11-28T18:10:40.088Z",
+  "totalItems": 2120,
+  "lastUpdate": "2026-11-29T00:19:43.486Z",
   "data": [
     {
       "id": 2623795,
@@ -59304,6 +59304,62 @@
         ],
         "7": [
           122819236715375
+        ]
+      }
+    },
+    {
+      "id": 23829122803908,
+      "name": "Baddie",
+      "description": "Thanks for buying\nJoin my group: https://www.roblox.com/communities/803186154/SuperSadHappyUGC#!/about",
+      "bundledItems": {
+        "1": [
+          109637415261372
+        ],
+        "2": [
+          104956707757218
+        ],
+        "3": [
+          83873241745827
+        ],
+        "4": [
+          101081661115794
+        ],
+        "5": [
+          89249064892570
+        ],
+        "6": [
+          110291005809851
+        ],
+        "7": [
+          111137251594942
+        ]
+      }
+    },
+    {
+      "id": 79918061030227,
+      "name": "R6 Holdable Weapons",
+      "description": "⚠️⚠️ Needs an R6 converter and Layered clothing weapon to work ⚠️⚠️\n\nR6 Converters: https://www.roblox.com/catalog?Keyword=R6&taxonomy=kfHzJwaNYM8s2CWRqYUhRa&salesTypeFilter=1\n\nHoldable Stuff: https://www.roblox.com/catalog?Keyword=Holdable&taxonomy=5G3bZScC9Hxp2D2EUtGSNm&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          116751475734696
+        ],
+        "2": [
+          75793288326595
+        ],
+        "3": [
+          114100890739196
+        ],
+        "4": [
+          102214045855889
+        ],
+        "5": [
+          80838761813796
+        ],
+        "6": [
+          134391997478122
+        ],
+        "7": [
+          125945362417169
         ]
       }
     }
