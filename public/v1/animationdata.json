@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2136,
-  "lastUpdate": "2026-11-30T21:02:32.699Z",
+  "totalItems": 2140,
+  "lastUpdate": "2026-12-01T09:54:05.625Z",
   "data": [
     {
       "id": 2623795,
@@ -59808,6 +59808,118 @@
         ],
         "7": [
           112668079681301
+        ]
+      }
+    },
+    {
+      "id": 109561441826198,
+      "name": "Tails Flying",
+      "description": "Fly like a fox! Twin spinning tails lift you off the ground for idle, walk, run, jump, fall, climb and swim.",
+      "bundledItems": {
+        "1": [
+          88703884018013
+        ],
+        "2": [
+          76879679035576
+        ],
+        "3": [
+          137871067898288
+        ],
+        "4": [
+          109885495901084
+        ],
+        "5": [
+          99196844702194
+        ],
+        "6": [
+          80413381416707
+        ],
+        "7": [
+          96270963393701
+        ]
+      }
+    },
+    {
+      "id": 175921280572942,
+      "name": "[R6] Noli Star - FORSAKEN",
+      "description": "USE WITH NOLI BUNDLE:\n\nhttps://www.roblox.com/catalog?Keyword=Noli&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=AvatarVerse&salesTypeFilter=1\n\nMore Forsaken Animation Packs:\n\nhttps://www.roblox.com/catalog?Keyword=Forsaken&taxonomy=whf6kUVBwk2xdwKUmRYN6G&CreatorName=AvatarVerse&salesTypeFilter=1\n\nANIMATED: Colina",
+      "bundledItems": {
+        "1": [
+          131560019821454
+        ],
+        "2": [
+          93668124472260
+        ],
+        "3": [
+          133696672053138
+        ],
+        "4": [
+          139897316263959
+        ],
+        "5": [
+          89581423955947
+        ],
+        "6": [
+          114878273190406
+        ],
+        "7": [
+          90470983249362
+        ]
+      }
+    },
+    {
+      "id": 119885607036875,
+      "name": "Cute Kawaii Wave Sayori",
+      "description": "Cute Kawaii Wave Sayori",
+      "bundledItems": {
+        "1": [
+          119512361464477
+        ],
+        "2": [
+          113899931206493
+        ],
+        "3": [
+          105198232332389
+        ],
+        "4": [
+          129314951027852
+        ],
+        "5": [
+          71224766624748
+        ],
+        "6": [
+          104283329983785
+        ],
+        "7": [
+          133214726582389
+        ]
+      }
+    },
+    {
+      "id": 201514007805346,
+      "name": "【⚡】Invincible Viltrum Supes Shaking Anim Pack V2",
+      "description": "The previous animation pack had noticeable flaws due to my rushed and careless work back then. I apologize for that. I’ve specially created this polished V2 version, and I hope you enjoy it.❤⭐\n\nMore in Celestial Craft\n————————————————————",
+      "bundledItems": {
+        "1": [
+          78982719634242
+        ],
+        "2": [
+          81890499089922
+        ],
+        "3": [
+          135738617633422
+        ],
+        "4": [
+          134901324701955
+        ],
+        "5": [
+          81971709517523
+        ],
+        "6": [
+          96982530647128
+        ],
+        "7": [
+          106874742901380
         ]
       }
     }
