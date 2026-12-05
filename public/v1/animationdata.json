@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2182,
-  "lastUpdate": "2026-12-05T06:55:51.325Z",
+  "totalItems": 2184,
+  "lastUpdate": "2026-12-05T16:15:37.734Z",
   "data": [
     {
       "id": 2623795,
@@ -61096,6 +61096,62 @@
         ],
         "7": [
           80094878988105
+        ]
+      }
+    },
+    {
+      "id": 9790219146575,
+      "name": "penguin animation pack",
+      "description": "yeah",
+      "bundledItems": {
+        "1": [
+          110014706060857
+        ],
+        "2": [
+          108054659221734
+        ],
+        "3": [
+          104151259952600
+        ],
+        "4": [
+          85131371528205
+        ],
+        "5": [
+          128238738179484
+        ],
+        "6": [
+          115716525813478
+        ],
+        "7": [
+          93529631223608
+        ]
+      }
+    },
+    {
+      "id": 106664366441700,
+      "name": "Korblox Right Leg Boy Pack",
+      "description": "A Korblox right leg animation pack for boys. Includes 2 idles, walk, run, jump, fall, climb, swim and swim idle.\n\nMore animation packs here: https://www.roblox.com/communities/140128445/Motion-Haven#!/store",
+      "bundledItems": {
+        "1": [
+          111402153104031
+        ],
+        "2": [
+          139209644946052
+        ],
+        "3": [
+          129535287413877
+        ],
+        "4": [
+          83844541695497
+        ],
+        "5": [
+          131263048497191
+        ],
+        "6": [
+          107592589702830
+        ],
+        "7": [
+          93145111027447
         ]
       }
     }
