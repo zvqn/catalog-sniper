@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2187,
-  "lastUpdate": "2026-12-06T13:04:10.087Z",
+  "totalItems": 2189,
+  "lastUpdate": "2026-12-06T21:42:39.707Z",
   "data": [
     {
       "id": 2623795,
@@ -61236,6 +61236,62 @@
         ],
         "7": [
           121600699669879
+        ]
+      }
+    },
+    {
+      "id": 278655830250118,
+      "name": "Sleigh Ride",
+      "description": "Use with one of these sleighs: https://www.roblox.com/catalog?Keyword=sleigh&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=texturized&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          116761575254829
+        ],
+        "2": [
+          106809306879856
+        ],
+        "3": [
+          126856952513245
+        ],
+        "4": [
+          70957071304577
+        ],
+        "5": [
+          127804584082769
+        ],
+        "6": [
+          83126126840567
+        ],
+        "7": [
+          140631727410081
+        ]
+      }
+    },
+    {
+      "id": 110004265800616,
+      "name": "Cute Model Sway",
+      "description": "cute n classy, elegant n soft!",
+      "bundledItems": {
+        "1": [
+          109104564096747
+        ],
+        "2": [
+          134394912285988
+        ],
+        "3": [
+          128273956711266
+        ],
+        "4": [
+          83570754316494
+        ],
+        "5": [
+          97532425724255
+        ],
+        "6": [
+          126836292792979
+        ],
+        "7": [
+          94851991870087
         ]
       }
     }
