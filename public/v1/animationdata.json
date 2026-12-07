@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2189,
-  "lastUpdate": "2026-12-06T21:42:39.707Z",
+  "totalItems": 2193,
+  "lastUpdate": "2026-12-07T03:10:43.215Z",
   "data": [
     {
       "id": 2623795,
@@ -61292,6 +61292,118 @@
         ],
         "7": [
           94851991870087
+        ]
+      }
+    },
+    {
+      "id": 242711844325468,
+      "name": "Standing Scythe Holdable Pack",
+      "description": "Made For Scythe Back Accessory\nhttps://www.roblox.com/catalog/91638919315070/Black-Scythe\n\nBundle R6 Holdable Back Accessory Required\nR6 Boy: https://www.roblox.com/bundles/262671408054073\nR6 Girl: https://www.roblox.com/bundles/129164301844752\n\nFloat Animation Packs\nDark lord Float: https://www.roblox.com/bundles/178149058738708\nScythe Float: https://www.roblox.com/bundles/9013476295127\nStaff Float: https://www.roblox.com/bundles/39964909654407\n\nStand Animation Packs\nDark lord Stand: https://www.roblox.com/bundles/108046286891755\nStaff Stand: https://www.roblox.com/bundles/240916113936042\n\nUse Accessory Adjustment to fit it better.",
+      "bundledItems": {
+        "1": [
+          75819373564608
+        ],
+        "2": [
+          122599285451651
+        ],
+        "3": [
+          129778742356508
+        ],
+        "4": [
+          74353668179495
+        ],
+        "5": [
+          111129721423692
+        ],
+        "6": [
+          109002638393596
+        ],
+        "7": [
+          80944988199145
+        ]
+      }
+    },
+    {
+      "id": 2235997863513,
+      "name": "Ninja Packpag",
+      "description": "👑 Ninja Animation Packpag\nCute Joy Animation PackFavorite For More and For Cheaper Price - Thank You!\n✅ Join my Roblox Group here: 👇\nhttps://www.roblox.com/communities/832866847/volodya-yagermeycer#!/about",
+      "bundledItems": {
+        "1": [
+          139794812245126
+        ],
+        "2": [
+          114952190417170
+        ],
+        "3": [
+          120575111078761
+        ],
+        "4": [
+          129969778853324
+        ],
+        "5": [
+          92798352186292
+        ],
+        "6": [
+          74162788635380
+        ],
+        "7": [
+          134053336740673
+        ]
+      }
+    },
+    {
+      "id": 189324208830545,
+      "name": "Sans The Skeleton Pack",
+      "description": "❤️ Favorite this Pack and join the group for new releases.\n\n✧ Animation Packs: https://www.roblox.com/communities/893783985/Genka-UGC#!/about",
+      "bundledItems": {
+        "1": [
+          81133033445538
+        ],
+        "2": [
+          140385467599457
+        ],
+        "3": [
+          136978337452891
+        ],
+        "4": [
+          129481199327507
+        ],
+        "5": [
+          138968571243459
+        ],
+        "6": [
+          109160576505936
+        ],
+        "7": [
+          73483559121636
+        ]
+      }
+    },
+    {
+      "id": 211428417751679,
+      "name": "Elf On The Shelf Animation Pack",
+      "description": "A Sneaky Shelf Elf.",
+      "bundledItems": {
+        "1": [
+          140714195494221
+        ],
+        "2": [
+          79312034121770
+        ],
+        "3": [
+          86675094197426
+        ],
+        "4": [
+          109144198757266
+        ],
+        "5": [
+          124401898377539
+        ],
+        "6": [
+          126995658203475
+        ],
+        "7": [
+          101355799012513
         ]
       }
     }
