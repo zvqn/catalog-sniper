@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2202,
-  "lastUpdate": "2026-12-08T04:09:27.019Z",
+  "totalItems": 2205,
+  "lastUpdate": "2026-12-08T16:26:19.942Z",
   "data": [
     {
       "id": 2623795,
@@ -61656,6 +61656,90 @@
         ],
         "7": [
           125749352677208
+        ]
+      }
+    },
+    {
+      "id": 9013476295127,
+      "name": "Scythe Floating Pack (Holdable)",
+      "description": "Use Accessory Adjustment to fit it better.\nScythe Back Accessory: https://www.roblox.com/catalog/91638919315070\n\nBundle R6 Holdable Back Accessory Required\nR6 Boy: https://www.roblox.com/bundles/262671408054073\nR6 Girl: https://www.roblox.com/bundles/129164301844752\n\nFloat Animation Packs\nDark lord Float: https://www.roblox.com/bundles/178149058738708\nStaff Float: https://www.roblox.com/bundles/39964909654407\n\nStand Animation Packs\nDark lord Stand: https://www.roblox.com/bundles/108046286891755\nScythe Stand: https://www.roblox.com/bundles/242711844325468\nStaff Stand: https://www.roblox.com/bundles/240916113936042",
+      "bundledItems": {
+        "1": [
+          79034615065853
+        ],
+        "2": [
+          87957677645773
+        ],
+        "3": [
+          71053381057618
+        ],
+        "4": [
+          115878893837405
+        ],
+        "5": [
+          79943009331622
+        ],
+        "6": [
+          130381821886991
+        ],
+        "7": [
+          74434321518182
+        ]
+      }
+    },
+    {
+      "id": 108046286891755,
+      "name": "Dark Lord Blade Stance Pack (Holdable)",
+      "description": "Use Accessory Adjustment to fit it better.\nDark Lord's Blade Accessory: https://www.roblox.com/catalog/136002598008289\n\nBundle R6 Holdable Back Accessory Required\nR6 Boy: https://www.roblox.com/bundles/262671408054073\nR6 Girl: https://www.roblox.com/bundles/129164301844752\n\nFloat Animation Packs\nDark lord Float: https://www.roblox.com/bundles/178149058738708\nScythe Float: https://www.roblox.com/bundles/9013476295127\nStaff Float: https://www.roblox.com/bundles/39964909654407\n\nStand Animation Packs\nScythe Stand: https://www.roblox.com/bundles/242711844325468\nStaff Stand: https://www.roblox.com/bundles/240916113936042",
+      "bundledItems": {
+        "1": [
+          127044508386957
+        ],
+        "2": [
+          89129992234959
+        ],
+        "3": [
+          73528751733879
+        ],
+        "4": [
+          91158089837672
+        ],
+        "5": [
+          71990975979461
+        ],
+        "6": [
+          80376161081711
+        ],
+        "7": [
+          126789381993580
+        ]
+      }
+    },
+    {
+      "id": 77140222184587,
+      "name": "Funny Jester",
+      "description": "Favorite For Cheaper 💫⭐",
+      "bundledItems": {
+        "1": [
+          101704299388085
+        ],
+        "2": [
+          137173889489022
+        ],
+        "3": [
+          70523115826109
+        ],
+        "4": [
+          91029300778110
+        ],
+        "5": [
+          76764043179207
+        ],
+        "6": [
+          120069240954168
+        ],
+        "7": [
+          107148074237655
         ]
       }
     }
