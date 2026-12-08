@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 116,
-  "lastUpdate": "2026-12-07T14:56:35.796Z",
+  "totalItems": 117,
+  "lastUpdate": "2026-12-08T04:10:11.452Z",
   "data": [
     {
       "id": 14618207727,
@@ -675,6 +675,11 @@
     {
       "id": 136340510232918,
       "name": "Ud'zal - Mood",
+      "description": ""
+    },
+    {
+      "id": 100022298014920,
+      "name": "Korblox Deathwalker - Mood",
       "description": ""
     }
   ]
