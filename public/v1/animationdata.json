@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2254,
-  "lastUpdate": "2026-12-14T04:17:21.625Z",
+  "totalItems": 2259,
+  "lastUpdate": "2026-12-14T22:10:40.330Z",
   "data": [
     {
       "id": 2623795,
@@ -63112,6 +63112,146 @@
         ],
         "7": [
           98145655749330
+        ]
+      }
+    },
+    {
+      "id": 178149058738708,
+      "name": "Dark Lord Blade Floating Pack (Holdable)",
+      "description": "Use Accessory Adjustment to fit it better.\nDark Lord's Blade Accessory: https://www.roblox.com/catalog/136002598008289\nStance Pack: https://www.roblox.com/bundles/108046286891755\n\nBundle R6 Holdable Back Accessory Required\nR6 Boy: https://www.roblox.com/bundles/262671408054073\nR6 Girl: https://www.roblox.com/bundles/129164301844752",
+      "bundledItems": {
+        "1": [
+          70372695502626
+        ],
+        "2": [
+          83641684512322
+        ],
+        "3": [
+          90795665961396
+        ],
+        "4": [
+          71973048137556
+        ],
+        "5": [
+          78099925057441
+        ],
+        "6": [
+          92496753785219
+        ],
+        "7": [
+          77767165570311
+        ]
+      }
+    },
+    {
+      "id": 181446227528547,
+      "name": "Monika Doki Doki Pack",
+      "description": "🛍️Shop More Here! https://www.roblox.com/catalog?taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=Iancelot&CreatorType=Group&salesTypeFilter=1\n\n❗Join The Group and Support! \nhttps://www.roblox.com/communities/744852727/Iancelot#!/store",
+      "bundledItems": {
+        "1": [
+          125598698262065
+        ],
+        "2": [
+          81393298721555
+        ],
+        "3": [
+          84246520863620
+        ],
+        "4": [
+          121167666121763
+        ],
+        "5": [
+          95103283489898
+        ],
+        "6": [
+          122316118902875
+        ],
+        "7": [
+          85859600237877
+        ]
+      }
+    },
+    {
+      "id": 184637566844928,
+      "name": "Christmas Cute Kawaii Elf",
+      "description": "⚠️ DMCA Activated!!!\n\n🔗 More Items: https://www.roblox.com/catalog?taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=StarLace&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          138988405563866
+        ],
+        "2": [
+          136729827634335
+        ],
+        "3": [
+          73821206915399
+        ],
+        "4": [
+          104027378752416
+        ],
+        "5": [
+          127577834909066
+        ],
+        "6": [
+          124558406917673
+        ],
+        "7": [
+          87365105848960
+        ]
+      }
+    },
+    {
+      "id": 235349144357620,
+      "name": "Bad Gal Animation Pack",
+      "description": "Version 1 : https://www.roblox.com/bundles/593482048064\n\nPROPERTY OF ILLE$TEGO © 🎀\n★ Steal = dmca\n\nSHOP MORE : https://www.roblox.com/communities/15624897/ILLE-TEGO#!/about",
+      "bundledItems": {
+        "1": [
+          124379051941602
+        ],
+        "2": [
+          139470720345334
+        ],
+        "3": [
+          127026040552146
+        ],
+        "4": [
+          94896817322118
+        ],
+        "5": [
+          106178320752396
+        ],
+        "6": [
+          131243874939833
+        ],
+        "7": [
+          99429139771540
+        ]
+      }
+    },
+    {
+      "id": 251943536983400,
+      "name": "R6 Suave Animation Pack",
+      "description": "Suave Animation Pack!!!",
+      "bundledItems": {
+        "1": [
+          87818428708017
+        ],
+        "2": [
+          123481880212925
+        ],
+        "3": [
+          122107430936033
+        ],
+        "4": [
+          117211949230365
+        ],
+        "5": [
+          116634380187831
+        ],
+        "6": [
+          125492021573000
+        ],
+        "7": [
+          113451982456844
         ]
       }
     }
