@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2259,
-  "lastUpdate": "2026-12-14T22:10:40.330Z",
+  "totalItems": 2262,
+  "lastUpdate": "2026-12-15T16:34:53.406Z",
   "data": [
     {
       "id": 2623795,
@@ -63252,6 +63252,90 @@
         ],
         "7": [
           113451982456844
+        ]
+      }
+    },
+    {
+      "id": 46114827245653,
+      "name": "Tsundere Anime School Girl",
+      "description": "More UGC: https://www.roblox.com/catalog?taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=Benere+%26+Chenere%27s+UGC&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          76359095397673
+        ],
+        "2": [
+          101832008425740
+        ],
+        "3": [
+          101572186366310
+        ],
+        "4": [
+          95239996530512
+        ],
+        "5": [
+          118197584542481
+        ],
+        "6": [
+          97826750764945
+        ],
+        "7": [
+          111925807276613
+        ]
+      }
+    },
+    {
+      "id": 53859225784215,
+      "name": "Cute Shy Girl Animation Pack",
+      "description": "shop maki salon for more",
+      "bundledItems": {
+        "1": [
+          112685634902868
+        ],
+        "2": [
+          76528601564997
+        ],
+        "3": [
+          99372889556229
+        ],
+        "4": [
+          131539261861152
+        ],
+        "5": [
+          111093829588981
+        ],
+        "6": [
+          100254576108423
+        ],
+        "7": [
+          137986415013355
+        ]
+      }
+    },
+    {
+      "id": 144459040468917,
+      "name": "Horror Protagonist Anim Pack",
+      "description": "You are alone, yet you feel completely surrounded. Is someone standing behind you, or is your mind just playing tricks?",
+      "bundledItems": {
+        "1": [
+          129646015888360
+        ],
+        "2": [
+          73222776899188
+        ],
+        "3": [
+          123260178177505
+        ],
+        "4": [
+          113301357437348
+        ],
+        "5": [
+          130972968919119
+        ],
+        "6": [
+          121870511467404
+        ],
+        "7": [
+          95878281989157
         ]
       }
     }
