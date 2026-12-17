@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2280,
-  "lastUpdate": "2026-12-17T00:50:58.734Z",
+  "totalItems": 2284,
+  "lastUpdate": "2026-12-17T07:00:30.200Z",
   "data": [
     {
       "id": 2623795,
@@ -63840,6 +63840,118 @@
         ],
         "7": [
           76784016358733
+        ]
+      }
+    },
+    {
+      "id": 145577148943502,
+      "name": "Nonchalant Chill Unbothered",
+      "description": "⭐Join our group for more animation packs!",
+      "bundledItems": {
+        "1": [
+          77841648979601
+        ],
+        "2": [
+          140657953907088
+        ],
+        "3": [
+          104288796422396
+        ],
+        "4": [
+          127414105056288
+        ],
+        "5": [
+          79789775509930
+        ],
+        "6": [
+          107026576921997
+        ],
+        "7": [
+          82269311096527
+        ]
+      }
+    },
+    {
+      "id": 140256771984896,
+      "name": "Void Aura Animation Pack",
+      "description": "Light Void Aura Animation Pack",
+      "bundledItems": {
+        "1": [
+          108633441517660
+        ],
+        "2": [
+          137960929288173
+        ],
+        "3": [
+          77741850592537
+        ],
+        "4": [
+          116726510979185
+        ],
+        "5": [
+          115794772907817
+        ],
+        "6": [
+          131813322164210
+        ],
+        "7": [
+          105114359631660
+        ]
+      }
+    },
+    {
+      "id": 271454835751254,
+      "name": "R6 Bloxy Cola Drink Holding Animation Pack",
+      "description": "Made for a holdable Bloxy Cola, one that works in R15 (so probably has to be a 3D clothing accessory) \nalso works best with default blocky",
+      "bundledItems": {
+        "1": [
+          94864692163824
+        ],
+        "2": [
+          79024514939133
+        ],
+        "3": [
+          76040662367181
+        ],
+        "4": [
+          121281011324478
+        ],
+        "5": [
+          124652781111494
+        ],
+        "6": [
+          113543436276770
+        ],
+        "7": [
+          70907519806123
+        ]
+      }
+    },
+    {
+      "id": 155118584224717,
+      "name": "Constant Cartoon Motion Animation Pack",
+      "description": "God bless youuu! Have an amazing day <3\nMore animations at \"Edwieen\"! https://www.roblox.com/communities/33205082/Edwieen#!/about",
+      "bundledItems": {
+        "1": [
+          119173325549626
+        ],
+        "2": [
+          113808492114637
+        ],
+        "3": [
+          130510605401913
+        ],
+        "4": [
+          112655460574221
+        ],
+        "5": [
+          117616130218893
+        ],
+        "6": [
+          133592858385113
+        ],
+        "7": [
+          99746391894573
         ]
       }
     }
