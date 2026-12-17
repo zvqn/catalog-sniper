@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2285,
-  "lastUpdate": "2026-12-17T14:12:37.114Z",
+  "totalItems": 2286,
+  "lastUpdate": "2026-12-17T19:39:04.502Z",
   "data": [
     {
       "id": 2623795,
@@ -63980,6 +63980,34 @@
         ],
         "7": [
           118859055238943
+        ]
+      }
+    },
+    {
+      "id": 183501939281175,
+      "name": "Scarlet Witch Wanda Animation Pack (Doomsday)",
+      "description": "Scarlet Witch Wanda Animation Pack (Doomsday)\n\n\n\n\nrat jammin",
+      "bundledItems": {
+        "1": [
+          91867159752990
+        ],
+        "2": [
+          72470040869876
+        ],
+        "3": [
+          77396127959179
+        ],
+        "4": [
+          103340567876334
+        ],
+        "5": [
+          86548886437826
+        ],
+        "6": [
+          89000979916621
+        ],
+        "7": [
+          115636952946668
         ]
       }
     }
