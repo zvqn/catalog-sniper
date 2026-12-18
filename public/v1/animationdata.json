@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2292,
-  "lastUpdate": "2026-12-18T04:44:06.400Z",
+  "totalItems": 2294,
+  "lastUpdate": "2026-12-18T11:02:48.730Z",
   "data": [
     {
       "id": 2623795,
@@ -64176,6 +64176,62 @@
         ],
         "7": [
           75479656759947
+        ]
+      }
+    },
+    {
+      "id": 73563187179128,
+      "name": "Cute Model Cat Girl",
+      "description": "More UGC: https://www.roblox.com/catalog?taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=Benere+%26+Chenere%27s+UGC&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          125638053761198
+        ],
+        "2": [
+          118607854045771
+        ],
+        "3": [
+          114445291827747
+        ],
+        "4": [
+          105673894948998
+        ],
+        "5": [
+          90124909754025
+        ],
+        "6": [
+          82996001504387
+        ],
+        "7": [
+          75740954797397
+        ]
+      }
+    },
+    {
+      "id": 209449093725996,
+      "name": "Ginger (Dandy's World)",
+      "description": "Join our animations group and leave a suggestion!",
+      "bundledItems": {
+        "1": [
+          126325321618549
+        ],
+        "2": [
+          102392205155984
+        ],
+        "3": [
+          110202633722526
+        ],
+        "4": [
+          137817897521174
+        ],
+        "5": [
+          78546873645022
+        ],
+        "6": [
+          106498176153021
+        ],
+        "7": [
+          86227749233068
         ]
       }
     }
