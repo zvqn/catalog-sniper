@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2294,
-  "lastUpdate": "2026-12-18T17:34:04.422Z",
+  "totalItems": 2296,
+  "lastUpdate": "2026-12-18T21:45:43.211Z",
   "data": [
     {
       "id": 2623795,
@@ -64232,6 +64232,62 @@
         ],
         "7": [
           86227749233068
+        ]
+      }
+    },
+    {
+      "id": 200321835356841,
+      "name": "Gojo",
+      "description": "Best Emotes: https://www.roblox.com/communities/702607622\n\n⭐ DONT FORGET TO FAVORITE AND JOIN GROUP!",
+      "bundledItems": {
+        "1": [
+          132874311097016
+        ],
+        "2": [
+          100815370413777
+        ],
+        "3": [
+          119157333538330
+        ],
+        "4": [
+          80103099631596
+        ],
+        "5": [
+          87322641158702
+        ],
+        "6": [
+          130881551279892
+        ],
+        "7": [
+          104037997497249
+        ]
+      }
+    },
+    {
+      "id": 481835814655499,
+      "name": "Minecraft Animation Pack",
+      "description": "Reference: Minecraft Steve\n\n\n\n\ntags: minecraft, steve, block, game, skyblock, alex, herobrine, bundle",
+      "bundledItems": {
+        "1": [
+          108949287285321
+        ],
+        "2": [
+          115429872037947
+        ],
+        "3": [
+          82805387135245
+        ],
+        "4": [
+          98492642190068
+        ],
+        "5": [
+          100524069896636
+        ],
+        "6": [
+          87489255071085
+        ],
+        "7": [
+          88863519213152
         ]
       }
     }
