@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2310,
-  "lastUpdate": "2026-12-19T07:39:03.127Z",
+  "totalItems": 2315,
+  "lastUpdate": "2026-12-19T13:58:24.799Z",
   "data": [
     {
       "id": 2623795,
@@ -64680,6 +64680,146 @@
         ],
         "7": [
           128138980226675
+        ]
+      }
+    },
+    {
+      "id": 451446568505715,
+      "name": "Cyclops Mutant Doomsday Hero",
+      "description": "More Doomsday Anim Packs:\n\nhttps://www.roblox.com/catalog?Keyword=Doomsday&taxonomy=whf6kUVBwk2xdwKUmRYN6G&CreatorName=AvatarVerse&salesTypeFilter=1\n\nANIMATED: Amanai",
+      "bundledItems": {
+        "1": [
+          101206265919480
+        ],
+        "2": [
+          111747809617324
+        ],
+        "3": [
+          84800340651826
+        ],
+        "4": [
+          116048900569528
+        ],
+        "5": [
+          136326915762323
+        ],
+        "6": [
+          117736490494236
+        ],
+        "7": [
+          94421449964480
+        ]
+      }
+    },
+    {
+      "id": 14447028129832,
+      "name": "Bubbly Animation",
+      "description": "💘",
+      "bundledItems": {
+        "1": [
+          96203834266342
+        ],
+        "2": [
+          78826618424158
+        ],
+        "3": [
+          88824622708230
+        ],
+        "4": [
+          137569641789240
+        ],
+        "5": [
+          127751383727178
+        ],
+        "6": [
+          89738778454684
+        ],
+        "7": [
+          137974751320178
+        ]
+      }
+    },
+    {
+      "id": 452704064417067,
+      "name": "Helicopter Animation Pack (🚁Spinning Propellers)",
+      "description": "!! YOU NEED THIS PROPELLERS AND BUNDLE !!\nhttps://www.roblox.com/catalog?Keyword=HELICOPTER&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=character+bundle&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          99012411304677
+        ],
+        "2": [
+          88263118814971
+        ],
+        "3": [
+          136795163104458
+        ],
+        "4": [
+          81388844211215
+        ],
+        "5": [
+          118190871931067
+        ],
+        "6": [
+          139825231448772
+        ],
+        "7": [
+          77699049283205
+        ]
+      }
+    },
+    {
+      "id": 2809960099881,
+      "name": "Cute Bubbly Kawaii Girl Animation Pack",
+      "description": "more in maki salon <3",
+      "bundledItems": {
+        "1": [
+          91576362669672
+        ],
+        "2": [
+          97624282830182
+        ],
+        "3": [
+          75278718930459
+        ],
+        "4": [
+          81299352059972
+        ],
+        "5": [
+          70558439423221
+        ],
+        "6": [
+          125991687391169
+        ],
+        "7": [
+          86278858697894
+        ]
+      }
+    },
+    {
+      "id": 149611077689992,
+      "name": "Floating Flying Godly Aura",
+      "description": "Feeling Godly\nMore UGC: https://www.roblox.com/catalog?CreatorName=Wospooki&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          98342152190041
+        ],
+        "2": [
+          101963384790261
+        ],
+        "3": [
+          94552673056573
+        ],
+        "4": [
+          71334051789155
+        ],
+        "5": [
+          72307617245457
+        ],
+        "6": [
+          83071477237334
+        ],
+        "7": [
+          140454780249691
         ]
       }
     }
