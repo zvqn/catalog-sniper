@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2321,
-  "lastUpdate": "2026-12-20T06:00:32.152Z",
+  "totalItems": 2322,
+  "lastUpdate": "2026-12-20T11:58:55.896Z",
   "data": [
     {
       "id": 2623795,
@@ -64988,6 +64988,34 @@
         ],
         "7": [
           106386404551273
+        ]
+      }
+    },
+    {
+      "id": 502171965903960,
+      "name": "R6 Femme Soule Tailwag Pack",
+      "description": "Tailwag Animation Pack Project\nFemme Tail: https://www.roblox.com/catalog/82133162771336\nPack 2: https://www.roblox.com/bundles/392737790326237\n\nR6 Blocky: https://www.roblox.com/bundles/456070551113708\nR6 Girl: https://www.roblox.com/bundles/445548357662798\nR6 Woman: https://www.roblox.com/bundles/307971045553531\nR6 Woman Blocky: https://www.roblox.com/bundles/340629889088512",
+      "bundledItems": {
+        "1": [
+          119737387534572
+        ],
+        "2": [
+          81730095938447
+        ],
+        "3": [
+          95323159176484
+        ],
+        "4": [
+          118449432706248
+        ],
+        "5": [
+          78905711717190
+        ],
+        "6": [
+          138886030730393
+        ],
+        "7": [
+          122984802414482
         ]
       }
     }
