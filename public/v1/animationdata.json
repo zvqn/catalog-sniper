@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2324,
-  "lastUpdate": "2026-12-20T21:20:42.228Z",
+  "totalItems": 2326,
+  "lastUpdate": "2026-12-21T01:01:40.345Z",
   "data": [
     {
       "id": 2623795,
@@ -65072,6 +65072,62 @@
         ],
         "7": [
           118408038488321
+        ]
+      }
+    },
+    {
+      "id": 198984973316249,
+      "name": "Gorilla Tag Animation Pack",
+      "description": "⚠️ MADE TO BE WORN WITH THESE BUNDLES:\n\nGorilla Tag - Recolorable:\nhttps://www.roblox.com/bundles/9340955686135/Gorilla-Tag-Recolorable-Gorilla-Anim\n\nGorilla Tag - 2D Clothing:\nhttps://www.roblox.com/bundles/139086718016951/Gorilla-Tag-2D-Clothing-Gorilla-Anim\n\n(YOU CAN PURCHASE THESE IN THE GROUP)",
+      "bundledItems": {
+        "1": [
+          79095299286772
+        ],
+        "2": [
+          122843017247024
+        ],
+        "3": [
+          125204253970989
+        ],
+        "4": [
+          136808524482592
+        ],
+        "5": [
+          96498464508858
+        ],
+        "6": [
+          139337319976539
+        ],
+        "7": [
+          80843666482486
+        ]
+      }
+    },
+    {
+      "id": 456924668702219,
+      "name": "Nonchalant Aura Doctor Doom",
+      "description": "Nonchalant Aura Doctor Doom",
+      "bundledItems": {
+        "1": [
+          112373369258755
+        ],
+        "2": [
+          136539923637451
+        ],
+        "3": [
+          130801688966174
+        ],
+        "4": [
+          139570620689999
+        ],
+        "5": [
+          101403045610887
+        ],
+        "6": [
+          115783018305949
+        ],
+        "7": [
+          100528370370056
         ]
       }
     }
