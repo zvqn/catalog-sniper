@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2331,
-  "lastUpdate": "2026-12-21T07:09:48.566Z",
+  "totalItems": 2333,
+  "lastUpdate": "2026-12-21T17:44:54.037Z",
   "data": [
     {
       "id": 2623795,
@@ -65268,6 +65268,62 @@
         ],
         "7": [
           94550363473668
+        ]
+      }
+    },
+    {
+      "id": 465613025117055,
+      "name": "Sports Car Pack (Remastered)",
+      "description": "R6 Car Animation Pack Project\nAnimation pack: https://www.roblox.com/bundles/465613025117055\nBundle: https://www.roblox.com/bundles/456070551113708\n\nWheels: https://www.roblox.com/catalog/132532940421330\nCar with windows: https://www.roblox.com/catalog/126967595499264\nCar without windows: https://www.roblox.com/catalog/89612860059265",
+      "bundledItems": {
+        "1": [
+          79500763566740
+        ],
+        "2": [
+          137568665788057
+        ],
+        "3": [
+          74799913942070
+        ],
+        "4": [
+          103500796552120
+        ],
+        "5": [
+          91939037690528
+        ],
+        "6": [
+          115951641756572
+        ],
+        "7": [
+          92408598597310
+        ]
+      }
+    },
+    {
+      "id": 29753173494514,
+      "name": "Killua HxH Animation Pack",
+      "description": "Killua Hunter x Hunter Animation Pack\n\n\n\n\nrat jammin",
+      "bundledItems": {
+        "1": [
+          129723266604378
+        ],
+        "2": [
+          113342908511609
+        ],
+        "3": [
+          99051933894439
+        ],
+        "4": [
+          85424851420444
+        ],
+        "5": [
+          138837325912460
+        ],
+        "6": [
+          130973773613032
+        ],
+        "7": [
+          103039245201671
         ]
       }
     }
