@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2341,
-  "lastUpdate": "2026-12-22T15:42:26.061Z",
+  "totalItems": 2342,
+  "lastUpdate": "2026-12-22T21:19:41.074Z",
   "data": [
     {
       "id": 2623795,
@@ -65548,6 +65548,34 @@
         ],
         "7": [
           80404245225879
+        ]
+      }
+    },
+    {
+      "id": 361480448082661,
+      "name": "Cyclops Pack (Avengers Doomsday)",
+      "description": "Cyclops Animation Pack (Avengers Doomsday)\n\n\n\n\nrato jammin",
+      "bundledItems": {
+        "1": [
+          83861586659591
+        ],
+        "2": [
+          129142073477859
+        ],
+        "3": [
+          125568444696737
+        ],
+        "4": [
+          81181279954257
+        ],
+        "5": [
+          139352632447331
+        ],
+        "6": [
+          133493284402366
+        ],
+        "7": [
+          128238605616512
         ]
       }
     }
