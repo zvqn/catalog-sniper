@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2336,
-  "lastUpdate": "2026-12-22T00:16:52.227Z",
+  "totalItems": 2340,
+  "lastUpdate": "2026-12-22T07:26:36.491Z",
   "data": [
     {
       "id": 2623795,
@@ -65408,6 +65408,118 @@
         ],
         "7": [
           111892068097957
+        ]
+      }
+    },
+    {
+      "id": 399660344379960,
+      "name": "Femme Soule Goddess",
+      "description": "Get more Bundles here: https://www.roblox.com/catalog?Category=1&CreatorName=Es%20and%20Et%20Animations&CreatorType=Group",
+      "bundledItems": {
+        "1": [
+          117211872874584
+        ],
+        "2": [
+          100355291017864
+        ],
+        "3": [
+          139060672183281
+        ],
+        "4": [
+          93626965322105
+        ],
+        "5": [
+          101770895184049
+        ],
+        "6": [
+          131965771783215
+        ],
+        "7": [
+          140152428022993
+        ]
+      }
+    },
+    {
+      "id": 366084314634651,
+      "name": "The Void Sentry Doomsday Superhero Aura",
+      "description": "More Doomsday Anim Packs:\n\nhttps://www.roblox.com/catalog?Keyword=Doomsday&taxonomy=whf6kUVBwk2xdwKUmRYN6G&CreatorName=AvatarVerse&salesTypeFilter=1\n\nANIMATED: Amanai",
+      "bundledItems": {
+        "1": [
+          82648977436577
+        ],
+        "2": [
+          103052975731193
+        ],
+        "3": [
+          70379122774431
+        ],
+        "4": [
+          73528094919573
+        ],
+        "5": [
+          125504845212663
+        ],
+        "6": [
+          87970738143688
+        ],
+        "7": [
+          100814754584840
+        ]
+      }
+    },
+    {
+      "id": 196419274821686,
+      "name": "[FORSKEN] John Doe Animation Pack",
+      "description": "\"The defunct code of the early days of Roblox courses through their body, consuming his mind as he now focuses on one thing: to kill everyone in his path.\"\n\nNot affiliated with the official Forsaken development team. If a member of the Forsaken development team has an issue with this animation pack, please notify me ASAP.\n\n!! DO NOT REUPLOAD !!\nUnauthorized copies of this animation pack will be reported to the correct sources.",
+      "bundledItems": {
+        "1": [
+          70666721302411
+        ],
+        "2": [
+          93736243210565
+        ],
+        "3": [
+          132284228847517
+        ],
+        "4": [
+          82532717805274
+        ],
+        "5": [
+          124081491758372
+        ],
+        "6": [
+          102792655509117
+        ],
+        "7": [
+          132246298385415
+        ]
+      }
+    },
+    {
+      "id": 211600340761976,
+      "name": "Cyclops Pack (Doomsday)",
+      "description": "Cyclops Animation Pack (Doomsday)\n\n\n\n\nrat jammin",
+      "bundledItems": {
+        "1": [
+          128940579275885
+        ],
+        "2": [
+          111008967653148
+        ],
+        "3": [
+          129783301100611
+        ],
+        "4": [
+          132601897159976
+        ],
+        "5": [
+          134947480814880
+        ],
+        "6": [
+          83010931631403
+        ],
+        "7": [
+          96838866879034
         ]
       }
     }
