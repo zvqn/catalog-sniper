@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2355,
-  "lastUpdate": "2026-12-23T16:27:19.763Z",
+  "totalItems": 2359,
+  "lastUpdate": "2026-12-23T21:53:51.075Z",
   "data": [
     {
       "id": 2623795,
@@ -65940,6 +65940,118 @@
         ],
         "7": [
           79192080272664
+        ]
+      }
+    },
+    {
+      "id": 496542127221627,
+      "name": "Vehicle Car Animation Pack (WHEELS WORK)",
+      "description": "Works with the car body's and bundle linked below\nCar body's: https://www.roblox.com/catalog?Keyword=vehicle+pack&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=Animated+Vehicle+Bundles&CreatorType=Group&salesTypeFilter=1\n\nbundle's: https://www.roblox.com/catalog?Keyword=vehicle+bundle&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=SeerUGC&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          119727153849027
+        ],
+        "2": [
+          71641710732120
+        ],
+        "3": [
+          84836049437528
+        ],
+        "4": [
+          114649086221501
+        ],
+        "5": [
+          92109958058358
+        ],
+        "6": [
+          127877578870677
+        ],
+        "7": [
+          71544522514509
+        ]
+      }
+    },
+    {
+      "id": 91066773950642,
+      "name": "Vampire Animation Pack",
+      "description": "🔗 More Items: https://www.roblox.com/catalog?taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=StarLace&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          93697229069671
+        ],
+        "2": [
+          70743078802637
+        ],
+        "3": [
+          127227998794323
+        ],
+        "4": [
+          112578237710766
+        ],
+        "5": [
+          97778070300941
+        ],
+        "6": [
+          124718767562391
+        ],
+        "7": [
+          97926916113437
+        ]
+      }
+    },
+    {
+      "id": 413939680574639,
+      "name": "Glitched Error Scary Laggy Psycho Hacker Pack",
+      "description": "⭐ High quality anim packs. Favorite for more and join group ⭐\nhttps://www.roblox.com/communities/327027635/Matvey-Animations#!/about",
+      "bundledItems": {
+        "1": [
+          96034893894076
+        ],
+        "2": [
+          105702857243676
+        ],
+        "3": [
+          127790019523733
+        ],
+        "4": [
+          107985468430137
+        ],
+        "5": [
+          71852056498829
+        ],
+        "6": [
+          114369137326727
+        ],
+        "7": [
+          117542977239331
+        ]
+      }
+    },
+    {
+      "id": 249783144132428,
+      "name": "Sonic Animation Pack",
+      "description": "Soniccccccccccc!",
+      "bundledItems": {
+        "1": [
+          104033815742180
+        ],
+        "2": [
+          99171546947893
+        ],
+        "3": [
+          71278227201197
+        ],
+        "4": [
+          125931084402382
+        ],
+        "5": [
+          78063381806134
+        ],
+        "6": [
+          91307824246132
+        ],
+        "7": [
+          130397879034908
         ]
       }
     }
