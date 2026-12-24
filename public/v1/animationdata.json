@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2359,
-  "lastUpdate": "2026-12-23T21:53:51.075Z",
+  "totalItems": 2364,
+  "lastUpdate": "2026-12-24T02:21:08.829Z",
   "data": [
     {
       "id": 2623795,
@@ -66052,6 +66052,146 @@
         ],
         "7": [
           130397879034908
+        ]
+      }
+    },
+    {
+      "id": 146241905638581,
+      "name": "Sentry Fly MCU Pack",
+      "description": "Do I wanna Larp\n\nWear Sentry FLYING Animation Pack anywhere you go! Inspired by Marvel!\n\nWe are not associated with Marvel, this is a fan-made item, all rights belong to their respective owners.",
+      "bundledItems": {
+        "1": [
+          125585937182540
+        ],
+        "2": [
+          94040992812867
+        ],
+        "3": [
+          74794878179416
+        ],
+        "4": [
+          123409366550270
+        ],
+        "5": [
+          130023123640916
+        ],
+        "6": [
+          120824521703808
+        ],
+        "7": [
+          124587729071525
+        ]
+      }
+    },
+    {
+      "id": 326311994014579,
+      "name": "Sleepy Emo Tired Animation Pack",
+      "description": "group - https://www.roblox.com/communities/605051213/dolleur#!/store",
+      "bundledItems": {
+        "1": [
+          76231914303347
+        ],
+        "2": [
+          87989207762968
+        ],
+        "3": [
+          77152179421680
+        ],
+        "4": [
+          132781023470105
+        ],
+        "5": [
+          109992460301020
+        ],
+        "6": [
+          98595888730803
+        ],
+        "7": [
+          94657431756666
+        ]
+      }
+    },
+    {
+      "id": 325829491098914,
+      "name": "Cute Femme Soule Bouncy 3.0",
+      "description": "Cute Femme Soule Bouncy 3.0",
+      "bundledItems": {
+        "1": [
+          139063025695974
+        ],
+        "2": [
+          70430506752386
+        ],
+        "3": [
+          127673932853706
+        ],
+        "4": [
+          95093961380292
+        ],
+        "5": [
+          113941410565896
+        ],
+        "6": [
+          85356667872538
+        ],
+        "7": [
+          125619598627633
+        ]
+      }
+    },
+    {
+      "id": 243994942687493,
+      "name": "Sentry Animation Pack (Doomsday)",
+      "description": "Sentry Animation Pack (Doomsday)\n\n\n\n\nrat jammin",
+      "bundledItems": {
+        "1": [
+          85972876722461
+        ],
+        "2": [
+          85189387975791
+        ],
+        "3": [
+          112938619487479
+        ],
+        "4": [
+          115012949258543
+        ],
+        "5": [
+          107119725669673
+        ],
+        "6": [
+          85735667734890
+        ],
+        "7": [
+          126288943309319
+        ]
+      }
+    },
+    {
+      "id": 416606552893654,
+      "name": "🎁 Nutcracker Pack [Forsaken] nutcr4ck3r",
+      "description": "The best animated Nutcracker pack/nutcr4ck3r for C00lkidd from Forsaken.\nJoin our community for more animations!\nhttps://www.roblox.com/communities/33909103/moregames-Demid#!/store.",
+      "bundledItems": {
+        "1": [
+          110269539622346
+        ],
+        "2": [
+          139361689577906
+        ],
+        "3": [
+          136321962420582
+        ],
+        "4": [
+          91579504046325
+        ],
+        "5": [
+          118630556495778
+        ],
+        "6": [
+          93583354227827
+        ],
+        "7": [
+          86559772687709
         ]
       }
     }
