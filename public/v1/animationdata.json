@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2364,
-  "lastUpdate": "2026-12-24T10:00:20.966Z",
+  "totalItems": 2366,
+  "lastUpdate": "2026-12-24T17:12:22.452Z",
   "data": [
     {
       "id": 2623795,
@@ -66192,6 +66192,62 @@
         ],
         "7": [
           86559772687709
+        ]
+      }
+    },
+    {
+      "id": 66639132877969,
+      "name": "Aura Animation Pack",
+      "description": "Feel the aura.\n\nMore Animations: https://www.roblox.com/catalog?=whf6kUVBwk2xdwKUmRYN6G&CreatorName=Ghosted&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          105839121728078
+        ],
+        "2": [
+          126595284800824
+        ],
+        "3": [
+          127289744879406
+        ],
+        "4": [
+          116420191047322
+        ],
+        "5": [
+          116592412410820
+        ],
+        "6": [
+          123759176894570
+        ],
+        "7": [
+          125218619580763
+        ]
+      }
+    },
+    {
+      "id": 237687515582008,
+      "name": "Thor Avenger Animation Pack (Doomsday)",
+      "description": "Thor Avenger Animation Pack\n\n\n\n\nrat jammin",
+      "bundledItems": {
+        "1": [
+          107274209271110
+        ],
+        "2": [
+          73553171554666
+        ],
+        "3": [
+          71220945580339
+        ],
+        "4": [
+          93666309820970
+        ],
+        "5": [
+          128327935511509
+        ],
+        "6": [
+          106360759668303
+        ],
+        "7": [
+          81038999050235
         ]
       }
     }
