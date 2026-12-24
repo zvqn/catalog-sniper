@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2366,
-  "lastUpdate": "2026-12-24T17:12:22.452Z",
+  "totalItems": 2367,
+  "lastUpdate": "2026-12-24T22:39:01.332Z",
   "data": [
     {
       "id": 2623795,
@@ -66248,6 +66248,34 @@
         ],
         "7": [
           81038999050235
+        ]
+      }
+    },
+    {
+      "id": 13704237336091,
+      "name": "Creepy Tall Monster Pack",
+      "description": "A creepy tall monster animation pack. Includes 2 idles, walk, run, jump, fall, climb, swim and swim idle.\n\nMore animation packs here: https://www.roblox.com/communities/140128445/Motion-Haven#!/store",
+      "bundledItems": {
+        "1": [
+          77399071079657
+        ],
+        "2": [
+          106627519988459
+        ],
+        "3": [
+          136119881390667
+        ],
+        "4": [
+          110232070312077
+        ],
+        "5": [
+          104232157678347
+        ],
+        "6": [
+          135309783575802
+        ],
+        "7": [
+          82735190915857
         ]
       }
     }
