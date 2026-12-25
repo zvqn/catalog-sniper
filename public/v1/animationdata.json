@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2372,
-  "lastUpdate": "2026-12-25T02:58:18.441Z",
+  "totalItems": 2375,
+  "lastUpdate": "2026-12-25T10:08:22.486Z",
   "data": [
     {
       "id": 2623795,
@@ -66416,6 +66416,90 @@
         ],
         "7": [
           139059645430154
+        ]
+      }
+    },
+    {
+      "id": 383791839621584,
+      "name": "Sentry Doomsday Thunderbolts Superhero",
+      "description": "More Doomsday Anim Packs:\n\nhttps://www.roblox.com/catalog?Keyword=Doomsday&taxonomy=whf6kUVBwk2xdwKUmRYN6G&CreatorName=AvatarVerse&salesTypeFilter=1\n\nANIMATED: Amanai",
+      "bundledItems": {
+        "1": [
+          109828837921033
+        ],
+        "2": [
+          126375867029103
+        ],
+        "3": [
+          100209839039934
+        ],
+        "4": [
+          134278872847438
+        ],
+        "5": [
+          84452245422659
+        ],
+        "6": [
+          96190255203324
+        ],
+        "7": [
+          94103731440348
+        ]
+      }
+    },
+    {
+      "id": 156278259865621,
+      "name": "Nonchalant Chill Boy",
+      "description": "Get more Bundles here: https://www.roblox.com/catalog?Category=1&CreatorName=Es%20and%20Et%20Animations&CreatorType=Group",
+      "bundledItems": {
+        "1": [
+          89714700348609
+        ],
+        "2": [
+          103777804111462
+        ],
+        "3": [
+          113086228920039
+        ],
+        "4": [
+          71782094955523
+        ],
+        "5": [
+          122155253603080
+        ],
+        "6": [
+          130800027300045
+        ],
+        "7": [
+          80462901731742
+        ]
+      }
+    },
+    {
+      "id": 557407370634114,
+      "name": "Randy (south park)",
+      "description": "Every animation in this pack is the Randy emote: idle, walk, run, jump, fall, climb and swim.",
+      "bundledItems": {
+        "1": [
+          86782240317271
+        ],
+        "2": [
+          119843195237392
+        ],
+        "3": [
+          94395373571508
+        ],
+        "4": [
+          124437201945503
+        ],
+        "5": [
+          85821008775266
+        ],
+        "6": [
+          75659755393454
+        ],
+        "7": [
+          102700087865299
         ]
       }
     }
