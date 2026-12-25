@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2367,
-  "lastUpdate": "2026-12-24T22:39:01.332Z",
+  "totalItems": 2372,
+  "lastUpdate": "2026-12-25T02:58:18.441Z",
   "data": [
     {
       "id": 2623795,
@@ -66276,6 +66276,146 @@
         ],
         "7": [
           82735190915857
+        ]
+      }
+    },
+    {
+      "id": 178600252513700,
+      "name": "Cute Animation Pack",
+      "description": "im the cutest",
+      "bundledItems": {
+        "1": [
+          93204597366641
+        ],
+        "2": [
+          129736363401082
+        ],
+        "3": [
+          87996755120114
+        ],
+        "4": [
+          139344300898376
+        ],
+        "5": [
+          71452582514437
+        ],
+        "6": [
+          106147388542720
+        ],
+        "7": [
+          121339711899136
+        ]
+      }
+    },
+    {
+      "id": 161354526183730,
+      "name": "Animal Animation Pack",
+      "description": "Get wild with it.\n\nMore Animations: https://www.roblox.com/catalog?=whf6kUVBwk2xdwKUmRYN6G&CreatorName=Ghosted&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          125329338957352
+        ],
+        "2": [
+          89433095825454
+        ],
+        "3": [
+          100486802237693
+        ],
+        "4": [
+          125656476072401
+        ],
+        "5": [
+          123812309394264
+        ],
+        "6": [
+          133793187178379
+        ],
+        "7": [
+          105971342109014
+        ]
+      }
+    },
+    {
+      "id": 321223773129771,
+      "name": "Femme Soule Bouncy",
+      "description": "Femme Soule Bouncy",
+      "bundledItems": {
+        "1": [
+          101249648219254
+        ],
+        "2": [
+          97008700725321
+        ],
+        "3": [
+          73022683025572
+        ],
+        "4": [
+          137112854483226
+        ],
+        "5": [
+          103450747109451
+        ],
+        "6": [
+          85304021397954
+        ],
+        "7": [
+          116988770222185
+        ]
+      }
+    },
+    {
+      "id": 485577115986231,
+      "name": "Glitch Animation Pack",
+      "description": "Glitch through reality with distorted, jittery movements and unpredictable animations.",
+      "bundledItems": {
+        "1": [
+          110476230420157
+        ],
+        "2": [
+          112647446179312
+        ],
+        "3": [
+          88115952450539
+        ],
+        "4": [
+          76248475247927
+        ],
+        "5": [
+          91692912290827
+        ],
+        "6": [
+          71554065893997
+        ],
+        "7": [
+          138608031297652
+        ]
+      }
+    },
+    {
+      "id": 273628519422033,
+      "name": "Santa Animation Pack",
+      "description": "Bring Christmas cheer to every step with jolly Santa-inspired animations!",
+      "bundledItems": {
+        "1": [
+          115815432525623
+        ],
+        "2": [
+          116683649450288
+        ],
+        "3": [
+          99411937178771
+        ],
+        "4": [
+          78312797762459
+        ],
+        "5": [
+          131988604754010
+        ],
+        "6": [
+          82135227050193
+        ],
+        "7": [
+          139059645430154
         ]
       }
     }
