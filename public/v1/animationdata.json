@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2392,
-  "lastUpdate": "2026-12-26T16:08:38.110Z",
+  "totalItems": 2393,
+  "lastUpdate": "2026-12-26T20:43:51.057Z",
   "data": [
     {
       "id": 2623795,
@@ -66976,6 +66976,34 @@
         ],
         "7": [
           124397645722724
+        ]
+      }
+    },
+    {
+      "id": 517916146040029,
+      "name": "Freddy Fazbear - FNAF",
+      "description": "More FNAF Animatronic Anim Packs:\n\nhttps://www.roblox.com/catalog?Keyword=FNAF&taxonomy=whf6kUVBwk2xdwKUmRYN6G&CreatorName=AvatarVerse&salesTypeFilter=1\n\nANIMATED: Amanai",
+      "bundledItems": {
+        "1": [
+          132471073262980
+        ],
+        "2": [
+          78023050944880
+        ],
+        "3": [
+          122775615831301
+        ],
+        "4": [
+          133364257637500
+        ],
+        "5": [
+          108853282565692
+        ],
+        "6": [
+          126678757736568
+        ],
+        "7": [
+          96543319557575
         ]
       }
     }
