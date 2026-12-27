@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2393,
-  "lastUpdate": "2026-12-26T20:43:51.057Z",
+  "totalItems": 2396,
+  "lastUpdate": "2026-12-27T00:30:05.410Z",
   "data": [
     {
       "id": 2623795,
@@ -67004,6 +67004,90 @@
         ],
         "7": [
           96543319557575
+        ]
+      }
+    },
+    {
+      "id": 155422860261581,
+      "name": "Iron Man Pack (Doomsday)",
+      "description": "Iron Man Animation Pack (Doomsday)\n\n\n\n\n\nrato jammin",
+      "bundledItems": {
+        "1": [
+          108186833000037
+        ],
+        "2": [
+          109281493935139
+        ],
+        "3": [
+          135234490584436
+        ],
+        "4": [
+          115891771426944
+        ],
+        "5": [
+          89642557548379
+        ],
+        "6": [
+          77023478411395
+        ],
+        "7": [
+          82466965124077
+        ]
+      }
+    },
+    {
+      "id": 560521994394066,
+      "name": "Headless Pack",
+      "description": "Headless Pack",
+      "bundledItems": {
+        "1": [
+          91519628860363
+        ],
+        "2": [
+          118734378160109
+        ],
+        "3": [
+          115788783079743
+        ],
+        "4": [
+          72052917681924
+        ],
+        "5": [
+          112703199908355
+        ],
+        "6": [
+          105467307374837
+        ],
+        "7": [
+          95365042414474
+        ]
+      }
+    },
+    {
+      "id": 226830775529255,
+      "name": "Scary Locust Dr Nowhere",
+      "description": "♡ Favorite this Pack and join the group for new releases.\n\n✧ Animation Packs:\nhttps://www.roblox.com/communities/645739419/Animation-Packs-For-You#!/store",
+      "bundledItems": {
+        "1": [
+          127553277505745
+        ],
+        "2": [
+          139943552129457
+        ],
+        "3": [
+          135190900140317
+        ],
+        "4": [
+          130327439969639
+        ],
+        "5": [
+          129137295138296
+        ],
+        "6": [
+          120282734975390
+        ],
+        "7": [
+          115350590476643
         ]
       }
     }
