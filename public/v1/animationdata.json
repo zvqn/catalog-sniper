@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2398,
-  "lastUpdate": "2026-12-27T06:58:23.684Z",
+  "totalItems": 2400,
+  "lastUpdate": "2026-12-27T14:23:32.280Z",
   "data": [
     {
       "id": 2623795,
@@ -67144,6 +67144,62 @@
         ],
         "7": [
           75690883074105
+        ]
+      }
+    },
+    {
+      "id": 550333084063796,
+      "name": "Crimson Reaper Animation (Girl)",
+      "description": "FULL SET - get all 3:\n1) Body: https://www.roblox.com/bundles/285379848518615\n2) Scythe: https://www.roblox.com/catalog/105711777177089\n3) Animation pack: this bundle\nScythe animation pack for girls: hold it, run with it, swim with it and sit on it.\nIMPORTANT: made only for the Crimson Reaper Girl body. On any other body the torso will look broken.",
+      "bundledItems": {
+        "1": [
+          111836784905167
+        ],
+        "2": [
+          123662258556115
+        ],
+        "3": [
+          136140473703324
+        ],
+        "4": [
+          140077016052050
+        ],
+        "5": [
+          74983344774322
+        ],
+        "6": [
+          74035495655408
+        ],
+        "7": [
+          131052696947748
+        ]
+      }
+    },
+    {
+      "id": 21231842300786,
+      "name": "Fake Headless",
+      "description": "R15 Headless animation pack.",
+      "bundledItems": {
+        "1": [
+          112968590794019
+        ],
+        "2": [
+          113728000597057
+        ],
+        "3": [
+          109849091263999
+        ],
+        "4": [
+          122163972925393
+        ],
+        "5": [
+          110639678966237
+        ],
+        "6": [
+          139440697901279
+        ],
+        "7": [
+          130231926316408
         ]
       }
     }
