@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2418,
-  "lastUpdate": "2026-12-29T08:00:19.764Z",
+  "totalItems": 2420,
+  "lastUpdate": "2026-12-29T16:27:42.436Z",
   "data": [
     {
       "id": 2623795,
@@ -67704,6 +67704,62 @@
         ],
         "7": [
           96165305790906
+        ]
+      }
+    },
+    {
+      "id": 329281507137155,
+      "name": "RC Car Animation Pack (🚗Remote Control)",
+      "description": "!! YOU NEED THIS BUNDLE !!\nhttps://www.roblox.com/catalog?Keyword=RC&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=character+bundle&CreatorType=Group&salesTypeFilter=1",
+      "bundledItems": {
+        "1": [
+          88196457858867
+        ],
+        "2": [
+          103530973851315
+        ],
+        "3": [
+          139447271353846
+        ],
+        "4": [
+          94905833845282
+        ],
+        "5": [
+          81607084327731
+        ],
+        "6": [
+          79053101220757
+        ],
+        "7": [
+          114679342802601
+        ]
+      }
+    },
+    {
+      "id": 24164871753740,
+      "name": "Silly Animation Pack",
+      "description": "by Braxden Animation Hub\n\nBring your character to life with fun, expressive, and goofy animations! 😄✨\n\nhttps://www.roblox.com/share/g/478249612",
+      "bundledItems": {
+        "1": [
+          123457527830074
+        ],
+        "2": [
+          104799162462251
+        ],
+        "3": [
+          100546206753163
+        ],
+        "4": [
+          134193621168344
+        ],
+        "5": [
+          100117175519904
+        ],
+        "6": [
+          78232206624734
+        ],
+        "7": [
+          102787678655336
         ]
       }
     }
