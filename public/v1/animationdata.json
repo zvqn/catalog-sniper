@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2408,
-  "lastUpdate": "2026-12-28T15:59:00.819Z",
+  "totalItems": 2411,
+  "lastUpdate": "2026-12-29T00:36:53.056Z",
   "data": [
     {
       "id": 2623795,
@@ -67424,6 +67424,90 @@
         ],
         "7": [
           119785387052203
+        ]
+      }
+    },
+    {
+      "id": 363746345056534,
+      "name": "Confident Baddie",
+      "description": "Confident Baddie Animation Pack",
+      "bundledItems": {
+        "1": [
+          120664764362039
+        ],
+        "2": [
+          122042045719053
+        ],
+        "3": [
+          140357401879273
+        ],
+        "4": [
+          140248530991213
+        ],
+        "5": [
+          77073971533449
+        ],
+        "6": [
+          120947993125835
+        ],
+        "7": [
+          103658172589789
+        ]
+      }
+    },
+    {
+      "id": 234979464453596,
+      "name": "Lazy Zombie",
+      "description": "⭐️ FAVORITE FOR FREE! ⭐️\n\n\n😊 To find more ugc, visit group: https://www.roblox.com/communities/189872931/Emote-CEO#!/about\n\n\nignore:\nblack sparkle time fedora, bstf, classic fedora, the classic fedora, cf, white sparkle time fedora, wstf, purple sparkle time fedora, pstf, pistf, stf, king, queen, barbie, makeup mask, slay, barbie, ayesha, mask, sapphire gaze preppy softie pastel cropped grunge y2k emo cyber vintage thrift fairy garden dahood barb mesh perky soft camisole sporty casual night day ruffled hot tied kawaii seasonal fall winter spring knit socks sweater dolls trendy streetwear fluffy formal comfy bow baby angel angelic thigh boots sleeve dark,wink,cheeks face,hat, Hat, Helm, Valkyrie, Blue, New, Cheap, Sparkle, Diamonds, Glow, Matching, Fit, Girls, Boys, Valkyrie, Helm, Identical, Violet Valkyrie, Violet, Valkyrie",
+      "bundledItems": {
+        "1": [
+          131557618723436
+        ],
+        "2": [
+          86710493690370
+        ],
+        "3": [
+          126347857247482
+        ],
+        "4": [
+          122065824232465
+        ],
+        "5": [
+          126109341500569
+        ],
+        "6": [
+          70889561152782
+        ],
+        "7": [
+          115046363904225
+        ]
+      }
+    },
+    {
+      "id": 32216426734685,
+      "name": "RPG Animation Pack",
+      "description": "RPG Animation Pack",
+      "bundledItems": {
+        "1": [
+          119783584445742
+        ],
+        "2": [
+          128596398079491
+        ],
+        "3": [
+          90005825747592
+        ],
+        "4": [
+          98144414441106
+        ],
+        "5": [
+          86700353613987
+        ],
+        "6": [
+          112282587855716
+        ],
+        "7": [
+          121167247118479
         ]
       }
     }
