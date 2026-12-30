@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2428,
-  "lastUpdate": "2026-12-30T11:41:52.416Z",
+  "totalItems": 2430,
+  "lastUpdate": "2026-12-30T19:17:12.983Z",
   "data": [
     {
       "id": 2623795,
@@ -67984,6 +67984,62 @@
         ],
         "7": [
           127852493422137
+        ]
+      }
+    },
+    {
+      "id": 323155458161498,
+      "name": "Starry Night [ANIMATED] Animation Pack",
+      "description": "The animation pack that makes the Starry Night set move. Idle, walk, run, jump, fall, climb and swim. The painting stays still without it.\n\nPut it on with:\nBody: https://www.roblox.com/bundles/400382745636688\nTop: https://www.roblox.com/catalog/88214081668734\nPants: https://www.roblox.com/catalog/137705272057653\nHead: https://www.roblox.com/catalog/129275688714304\n\nWorks in games that let you use your own animations.\n\nmade by saintvaporchrome",
+      "bundledItems": {
+        "1": [
+          111399239086970
+        ],
+        "2": [
+          99131821392958
+        ],
+        "3": [
+          113706205394622
+        ],
+        "4": [
+          127030670916834
+        ],
+        "5": [
+          74877058434186
+        ],
+        "6": [
+          77788431732405
+        ],
+        "7": [
+          90041215632283
+        ]
+      }
+    },
+    {
+      "id": 342003512328127,
+      "name": "Gambit Pack (Avengers Doomsday)",
+      "description": "Gambit Animation Pack (Avengers Doomsday)\n\n\n\n\nrato jammin",
+      "bundledItems": {
+        "1": [
+          96461648333791
+        ],
+        "2": [
+          109412909896221
+        ],
+        "3": [
+          80147865524109
+        ],
+        "4": [
+          136277132934735
+        ],
+        "5": [
+          76531227836177
+        ],
+        "6": [
+          129207939812726
+        ],
+        "7": [
+          93397877206459
         ]
       }
     }
