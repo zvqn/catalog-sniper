@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2437,
-  "lastUpdate": "2026-12-31T07:51:53.608Z",
+  "totalItems": 2439,
+  "lastUpdate": "2026-12-31T16:10:13.082Z",
   "data": [
     {
       "id": 2623795,
@@ -68236,6 +68236,62 @@
         ],
         "7": [
           85975832705085
+        ]
+      }
+    },
+    {
+      "id": 378827504082408,
+      "name": "Sandworm Rider Animation Pack",
+      "description": "❗Must use custom R6 bundle❗\n❗WORK BEST WHEN YOUR BODY SCALING IS AT 100% HEIGHT AND WIDTH!❗\n⭐ R6 Character ⭐: \n⭐ Animation bundle and recolors ⭐:",
+      "bundledItems": {
+        "1": [
+          128992488222730
+        ],
+        "2": [
+          90597454086388
+        ],
+        "3": [
+          96452318393421
+        ],
+        "4": [
+          114819003272095
+        ],
+        "5": [
+          76442847071094
+        ],
+        "6": [
+          75651389700401
+        ],
+        "7": [
+          91375841455492
+        ]
+      }
+    },
+    {
+      "id": 416814171473480,
+      "name": "R6 Retro (Old Roblox)",
+      "description": "Move just like the character! This animation pack is made to match the way they move.\n\nIncludes all animations: Idle, Walk, Run, Jump, Fall, Climb and Swim.\n\n✅ Mix and match with your other animations in the Avatar Editor\n\nJoin our group and suggest the next character!",
+      "bundledItems": {
+        "1": [
+          129794618562230
+        ],
+        "2": [
+          96874561589494
+        ],
+        "3": [
+          130393868956174
+        ],
+        "4": [
+          129371094393684
+        ],
+        "5": [
+          95051295888615
+        ],
+        "6": [
+          105776449044311
+        ],
+        "7": [
+          100832304178995
         ]
       }
     }
