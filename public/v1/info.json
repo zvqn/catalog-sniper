@@ -1,12 +1,12 @@
 {
   "version": "2.0.0",
-  "lastUpdate": "2026-12-31T16:11:04.000Z",
+  "lastUpdate": "2026-12-31T22:35:01.000Z",
   "emotes": {
-    "count": 65796,
+    "count": 65885,
     "path": "/v1/emotedata.json"
   },
   "animations": {
-    "count": 2439,
+    "count": 2440,
     "path": "/v1/animationdata.json"
   },
   "moods": {
