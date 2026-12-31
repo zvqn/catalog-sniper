@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2435,
-  "lastUpdate": "2026-12-31T00:58:26.892Z",
+  "totalItems": 2437,
+  "lastUpdate": "2026-12-31T07:51:53.608Z",
   "data": [
     {
       "id": 2623795,
@@ -68180,6 +68180,62 @@
         ],
         "7": [
           79715448435451
+        ]
+      }
+    },
+    {
+      "id": 289803651978134,
+      "name": "【Animated Cyberware】Cyberpunk Anim Pack",
+      "description": "⚠For the best results, use it with the animation pack⚠\n\nBundle: https://www.roblox.com/bundles/441422682442253/Animated-Cyberware-Cyberpunk-Modification-Body\n\nHand Cannon Pose: Comming Soon...\n\nMantis Blades Pose: Comming Soon...\n\nEquipped cyberware: \nArm-mounted Mantis Blades\nLeg-mounted Mantis Blades\nSandevistan\nCybernetic eye\nHand cannon\nShoulder-mounted rocket launcher\n\nCyberware modification rate: 60%🔥\n\n🔥Able for korblox headless🔥\n\nMore in Celestial Craft\n————————————————————",
+      "bundledItems": {
+        "1": [
+          129714988644274
+        ],
+        "2": [
+          73354129522249
+        ],
+        "3": [
+          126556148569571
+        ],
+        "4": [
+          134795805053232
+        ],
+        "5": [
+          73445398694490
+        ],
+        "6": [
+          71103255899205
+        ],
+        "7": [
+          117828781692253
+        ]
+      }
+    },
+    {
+      "id": 373710148456844,
+      "name": "[R6] Noli Star Milestone 4 - Forsaken",
+      "description": "USE WITH NOLI BUNDLE:\n\nhttps://www.roblox.com/catalog?Keyword=Noli&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=AvatarVerse&salesTypeFilter=1\n\nMore Forsaken Animation Packs:\n\nhttps://www.roblox.com/catalog?Keyword=Forsaken&taxonomy=whf6kUVBwk2xdwKUmRYN6G&CreatorName=AvatarVerse&salesTypeFilter=1\n\nANIMATED: Colina",
+      "bundledItems": {
+        "1": [
+          132624709267373
+        ],
+        "2": [
+          89794325804310
+        ],
+        "3": [
+          133342995934987
+        ],
+        "4": [
+          137672442983766
+        ],
+        "5": [
+          80648452272175
+        ],
+        "6": [
+          85961686519639
+        ],
+        "7": [
+          85975832705085
         ]
       }
     }
