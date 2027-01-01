@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2456,
-  "lastUpdate": "2027-01-01T03:39:55.611Z",
+  "totalItems": 2457,
+  "lastUpdate": "2027-01-01T12:24:12.592Z",
   "data": [
     {
       "id": 2623795,
@@ -68768,6 +68768,34 @@
         ],
         "7": [
           97842464268639
+        ]
+      }
+    },
+    {
+      "id": 82256658099734,
+      "name": "(R6) Casual Animation Pack",
+      "description": "designed for r6\ncasual / standard / survivor animation pack\njoin the group for more animation packs if you'd like",
+      "bundledItems": {
+        "1": [
+          109852103132505
+        ],
+        "2": [
+          120202292282550
+        ],
+        "3": [
+          75416314298698
+        ],
+        "4": [
+          132129126468303
+        ],
+        "5": [
+          115520866004591
+        ],
+        "6": [
+          116292778953203
+        ],
+        "7": [
+          70829702424683
         ]
       }
     }
