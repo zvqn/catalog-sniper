@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 2457,
-  "lastUpdate": "2027-01-01T12:24:12.592Z",
+  "totalItems": 2458,
+  "lastUpdate": "2027-01-01T20:45:51.723Z",
   "data": [
     {
       "id": 2623795,
@@ -68796,6 +68796,34 @@
         ],
         "7": [
           70829702424683
+        ]
+      }
+    },
+    {
+      "id": 463564400751891,
+      "name": "RC Helicopter Animation Pack (🚁Remote Control)",
+      "description": "!! YOU NEED THIS BUNDLE !!\nhttps://www.roblox.com/catalog?Keyword=RC+Helicopter&taxonomy=tZsUsd2BqGViQrJ9Vs3Wah&CreatorName=character+bundle&CreatorType=Group&salesTypeFilter=1&SortType=3",
+      "bundledItems": {
+        "1": [
+          135463858226965
+        ],
+        "2": [
+          118791454647186
+        ],
+        "3": [
+          110876059807589
+        ],
+        "4": [
+          120787098046347
+        ],
+        "5": [
+          97091607461479
+        ],
+        "6": [
+          92892338464273
+        ],
+        "7": [
+          115938249745401
         ]
       }
     }
